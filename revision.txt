@@ -1,2 +1,5 @@
 Hi, I am bhuvana. 
 i will be using this file. 
+I am using this file to practice my git. 
+The commands are to be memorized 
+next
